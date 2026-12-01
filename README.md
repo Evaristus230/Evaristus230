@@ -41,12 +41,15 @@ unverified remediation as a result.
 
 | Area | What I actually use |
 |---|---|
-| **Windows support** | Device Manager and problem codes, driver store and INF inspection, `pnputil`, `setupapi.dev.log`, Event Viewer, service and startup triage, user accounts, printers, backups |
-| **Scripting** | PowerShell (WMI/CIM, P/Invoke, HTML report generation), Bash, Git |
+| **Windows support** | Device Manager and problem codes, driver store and INF inspection, `pnputil`, `setupapi.dev.log`, Event Viewer and event correlation, service and startup triage, user accounts, printers, backups |
+| **PowerShell** | WMI/CIM queries, P/Invoke, window automation, scripted evidence capture, JSON export |
+| **Networking** | IP addressing, DNS and DHCP fundamentals, `netsh`, adapter and miniport state, NDIS, packet capture |
 | **Linux** | Command line, systemd and journald, log and evidence collection, process and memory analysis |
-| **Networking** | IP addressing, DNS and DHCP fundamentals, `netsh`, adapter and miniport state, packet capture |
-| **Cloud** | AWS IAM, CLI, account operations, cost and access hygiene |
-| **Security** | Nessus scanning and triage, endpoint baselining, incident documentation |
+| **Documentation** | Incident reports to service-desk escalation standard, reproducible evidence capture |
+
+The Device Manager lab is the public evidence for the Windows, PowerShell,
+networking and documentation rows. The Linux row comes from lab work I have not
+published yet.
 
 ---
 
